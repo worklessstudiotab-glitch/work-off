@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#111315">
+  <title>Soporte — OFF/WORK</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=League+Spartan:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="main.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+<header class="site-header">
+  <a class="brand" href="index.html" aria-label="OFF/WORK, inicio"><img class="brand-logo" src="assets/logo.png" alt="Logo OFF/WORK"><span class="brand-name">OFF/WORK</span></a>
+  <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav">MENÚ <span aria-hidden="true">☰</span></button>
+  <nav class="main-nav" id="main-nav" aria-label="Navegación principal">
+    <a class="nav-link" href="index.html">OFF/WORK</a>
+    <a class="nav-link" href="studio.html">STUDIO</a>
+    <a class="nav-link active" href="soporte.html" aria-current="page">SOPORTE</a>
+    <button class="search-open" type="button" aria-label="Buscar contenido" title="Buscar">⌕</button>
+  </nav>
+</header>
+
+<main>
+  <section class="page-heading page-width">
+    <p class="eyebrow">RECURSOS / ORIENTACIÓN</p>
+    <h1>INFORMACIÓN<br><span>QUE TE RESPALDA.</span></h1>
+    <div class="gold-rule"></div>
+  </section>
+  <section class="resource-grid page-width">
+    <article class="resource-card"><span class="resource-index">APOYO 01</span><h2>Derechos laborales</h2><p>Conoce tus derechos, las jornadas laborales, el salario y los descansos que establece la ley.</p>
+      <a class="text-link" href="https://www.gob.mx/profedet?utm_source" target="_blank" rel="noopener noreferrer">VISITAR RECURSO↗</a></article>
+    <article class="resource-card"><span class="resource-index">APOYO 02</span><h2>Orientación y ayuda</h2><p>Encuentra instituciones que pueden orientarte ante posibles abusos laborales.</p>
+      <a class="text-link" href="https://www.gob.mx/cfcrl" target="_blank" rel="noopener noreferrer">ENCONTRAR AYUDA ↗</a></article>
+    <article class="resource-card"><span class="resource-index">APOYO 03</span><h2>Preguntas frecuentes</h2><p>Resuelve dudas sobre contratos, horas extra, pagos y condiciones de trabajo.</p>
+      <a class="text-link" href="#" data-placeholder-link>RESOLVER DUDAS↗</a></article>
+  </section>
+</main>
+
+<dialog class="search-dialog" id="search-dialog" aria-labelledby="search-title">
+  <form method="dialog" class="search-top"><strong id="search-title">BUSCAR EN OFF/WORK</strong><button class="dialog-close" aria-label="Cerrar búsqueda">×</button></form>
+  <label class="sr-only" for="site-search">Buscar palabras o temas</label>
+  <input id="site-search" type="search" placeholder="Busca una palabra o subtítulo…">
+  <p class="search-hint">Busca títulos y texto en esta página.</p>
+  <div id="search-results" class="search-results" aria-live="polite"></div>
+</dialog>
+</body>
+</html>
